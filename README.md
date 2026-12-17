@@ -19,3 +19,7 @@ Split any trip or party bill. ATom Split works out who owes whom, reduces it to 
 Plain HTML, CSS and vanilla JS in one file. No build step, no dependencies (the only external requests are Google Fonts and a QR generator from a CDN). Deployed on GitHub Pages.
 
 Part of the [ATom Tools](https://aicodedecode.github.io/portfolio/) suite by [ProfitAI](https://profitai.in).
+
+---
+
+Shipped 17 December 2026.
