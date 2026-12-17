@@ -19,6 +19,7 @@ Split any trip or party bill. ATom Split works out who owes whom, reduces it to 
 - Add the UPI ID for everyone who should receive money, not just the payer: the settle-up links and QRs pay the receiver, not the payer.
 - Use Exact amounts when the bill is uneven (one person's dessert, someone's extra cab seat); use Equal for shared costs.
 - The WhatsApp summary names each payment and the UPI ID to pay, so the group can settle without opening the tool.
+- No cookies, no accounts, no tracking.
 
 ## Stack
 
